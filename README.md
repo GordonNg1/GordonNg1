@@ -17,11 +17,6 @@ My experience spans full-stack development, backend engineering, computer system
 - Distributed systems and backend development
 - CI/CD and infrastructure automation
 - Self-hosted applications and containerized services
-
-## Connect With Me
-
-- LinkedIn
-- Email
 <!--
 **GordonNg1/GordonNg1** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
